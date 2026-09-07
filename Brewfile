@@ -8,6 +8,8 @@ brew "tmux"
 brew "tree"
 brew "the_silver_searcher"  # ag — fast code search
 brew "fd"  # fast, user-friendly alternative to find
+brew "fzf"  # fuzzy finder
+brew "zoxide"  # smarter cd
 brew "mise"
 brew "node"
 brew "python"

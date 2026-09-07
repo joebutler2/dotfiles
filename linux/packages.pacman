@@ -6,6 +6,8 @@ tmux
 tree
 the_silver_searcher
 fd
+fzf
+zoxide
 nodejs
 npm
 python

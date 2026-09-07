@@ -6,6 +6,8 @@ tmux
 tree
 silversearcher-ag
 fd-find
+fzf
+zoxide
 nodejs
 python3
 
