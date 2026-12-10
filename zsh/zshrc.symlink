@@ -1,7 +1,10 @@
 # ~/.zshrc — sources every topic's *.zsh file, then loads a local,
 # machine-specific override if one exists (never committed).
 
-DOTFILES_ROOT="$HOME/dotfiles"
+# Resolve the repo root from this file's real location (following the
+# ~/.zshrc symlink), so the clone can live anywhere. Override by exporting
+# DOTFILES_ROOT beforehand.
+DOTFILES_ROOT="${DOTFILES_ROOT:-${${(%):-%x}:A:h:h}}"
 
 for file in "$DOTFILES_ROOT"/*/*.zsh; do
   [ -r "$file" ] && source "$file"
